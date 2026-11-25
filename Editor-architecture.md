@@ -14,4 +14,6 @@
 
 На старте фазы 3 пакет `engine-editor` уже зависит от `engine-app`. Точка входа редактора и пакет `engine-ui` пока представляют собой заготовки. Первое применение UI запланировано для HUD и меню в фазе 4, редактор сцен — в фазе 5.
 
+План работы с материалами, шейдерами и анимацией описан в [дорожной карте после MVP](Post-MVP-roadmap).
+
 [Архитектура движка](https://github.com/Manshooo/rgine/blob/master/docs/ARCHITECTURE.md) · [Модель авторских данных](https://github.com/Manshooo/rgine/blob/master/docs/adr/0004-authoring-data-model.md) · [Дорожная карта](https://github.com/Manshooo/rgine/blob/master/docs/ROADMAP.md)
